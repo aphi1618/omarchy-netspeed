@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "netspeed",
+  "name": "Internet Speed",
+  "version": "1.0.0",
+  "author": "aphi1618",
+  "description": "Live download and upload throughput in the bar",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Internet Speed",
+    "description": "Live download and upload throughput, with a detail popup.",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "showUpload": true,
+      "bits": false
+    },
+    "schema": [
+      {
+        "key": "showUpload",
+        "type": "boolean",
+        "label": "Show upload speed",
+        "description": "Show the upload rate next to the download rate in the bar.",
+        "defaultValue": true
+      },
+      {
+        "key": "bits",
+        "type": "boolean",
+        "label": "Show in bits",
+        "description": "Use bits per second (Mbit/s) instead of bytes per second (MB/s).",
+        "defaultValue": false
+      }
+    ]
+  }
+}

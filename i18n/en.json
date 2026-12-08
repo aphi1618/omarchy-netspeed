@@ -1,0 +1,9 @@
+{
+  "tooltip.download": "Download %1",
+  "tooltip.upload": "Upload %1",
+  "popup.title": "Internet Speed",
+  "popup.download": "Download",
+  "popup.upload": "Upload",
+  "popup.interface": "Interface",
+  "popup.allInterfaces": "All interfaces"
+}
